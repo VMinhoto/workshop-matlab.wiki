@@ -8,6 +8,6 @@
 ## Exercises
 
 ## Brought you by
-.center[![](https://avatars1.githubusercontent.com/u/33106297?s=70)]
+![](https://avatars1.githubusercontent.com/u/33106297?s=70)
 
 :octocat: [Vitor Daniel Minhoto](https://github.com/VMinhoto)
