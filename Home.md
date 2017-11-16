@@ -3,7 +3,7 @@
 
 ## Playgrounds
 This is where you will find some **examples**. With this **examples** you will be able to learn faster and good programming practices. The available playgrounds are:
-1. [Primitive Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_primitive_variables)
+1. [Primitive Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_primitive_variables) - How variables work in **Matlab**
 2. [Data Structures](https://github.com/VMinhoto/workshop-matlab/wiki/playground_02_data_structures)
 3. [Control Flow](https://github.com/VMinhoto/workshop-matlab/wiki/playground_03_control_flow)
 4. [Functions](https://github.com/VMinhoto/workshop-matlab/wiki/playground_04_functions)
