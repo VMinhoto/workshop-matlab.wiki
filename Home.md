@@ -3,7 +3,6 @@
 
 ## Playgrounds
 This is where you will find some **examples**. With this **examples** you will be able to learn faster and good programming practices. The available playgrounds are:
-
 1. [Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_Variables)
 
 ## Exercises
