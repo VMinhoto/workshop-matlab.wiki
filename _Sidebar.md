@@ -12,7 +12,7 @@
 
 ## Exercises
 
-##Challenges
+## Challenges
 
 ## Brought you by
 ![](https://avatars1.githubusercontent.com/u/33106297?s=70)
