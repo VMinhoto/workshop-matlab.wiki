@@ -12,4 +12,4 @@
 
 :octocat: [Vitor Daniel Minhoto](https://github.com/VMinhoto)
 ___
-![](https://drive.google.com/drive/u/0/folders/0B8q7Tlk5OvZMaGFsMk9aTDJEZE0)
+![](http://up.ieee-pt.org/assets/images/ieee.png)
