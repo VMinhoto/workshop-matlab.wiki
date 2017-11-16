@@ -3,11 +3,11 @@
 
 ## Playgrounds
 This is where you will find some **examples**. With this **examples** you will be able to learn faster and good programming practices. The available playgrounds are:
-1. [Primitive Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_primitive_variables) - How variables work in **Matlab**
-2. [Data Structures](https://github.com/VMinhoto/workshop-matlab/wiki/playground_02_data_structures) 
-3. [Control Flow](https://github.com/VMinhoto/workshop-matlab/wiki/playground_03_control_flow) - `if`, `for`, `while`
-4. [Functions](https://github.com/VMinhoto/workshop-matlab/wiki/playground_04_functions) - functions, input/output parameters and error tests.
-5. [IO](https://github.com/VMinhoto/workshop-matlab/wiki/playground_05_IO) - input/output from console and files.
+1. [Primitive Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_primitive_variables) - How variables work in **Matlab**.
+2. [Data Structures](https://github.com/VMinhoto/workshop-matlab/wiki/playground_02_data_structures) - Storing Data in **Matlab**.
+3. [Control Flow](https://github.com/VMinhoto/workshop-matlab/wiki/playground_03_control_flow) - `if`, `for` and `while`
+4. [Functions](https://github.com/VMinhoto/workshop-matlab/wiki/playground_04_functions) - Functions, input/output parameters and error tests.
+5. [IO](https://github.com/VMinhoto/workshop-matlab/wiki/playground_05_IO) - Input/output from console and files.
 
 ## Exercises
 In this section you will find some exercises for you to follow at your own pace. Feel free to jump basic stuff if you already feel comfortable with that category. Also if you have some questions ask the monitores! If you are at home just send it by e-mail!
