@@ -1,7 +1,8 @@
-# Intro
+## Intro
+* [Home](github.com/VMinhoto/workshop-matlab/wiki/home)
 
-# Playgrounds
+## Playgrounds
 
-# Exercises
+## Exercises
 
-# Brought you by
+## Brought you by
