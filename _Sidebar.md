@@ -1,5 +1,5 @@
 ## Intro
-* [Home](github.com/VMinhoto/workshop-matlab/wiki/Home)
+* [Home](https://github.com/VMinhoto/workshop-matlab/wiki)
 
 ## Playgrounds
 
