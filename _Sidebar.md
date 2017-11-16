@@ -8,3 +8,4 @@
 ## Exercises
 
 ## Brought you by
+!(https://avatars1.githubusercontent.com/u/33106297)
