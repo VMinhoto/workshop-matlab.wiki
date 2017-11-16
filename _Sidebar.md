@@ -4,7 +4,7 @@
 * [Presentation CHANGE LINK](https://google.com)
 
 ## Playgrounds
-1. [Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_Variables)
+1. [Primitive Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_Variables)
 
 ## Exercises
 
