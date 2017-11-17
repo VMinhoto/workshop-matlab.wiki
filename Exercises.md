@@ -27,7 +27,7 @@ Enter number of rows: 3
 ```
 
 ### 4. Follow the robots 🤖 
-A robot moves in a plane starting from the original point (1,1). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps. The trace of robot movement is shown as the following:
+A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps. The trace of robot movement is shown as the following:
 ```
 UP 5
 DOWN 3
@@ -35,46 +35,23 @@ LEFT 3
 RIGHT 2
 ```
 
-The numbers after each direction are steps. Write a program to read directions from a text file and compute the distance from current position after a sequence of movement and original point. If the distance is a float, then just print the nearest integer. 
+The numbers after each direction are steps. Write a program to read directions from the workspace, while the user don't input end, and compute the distance from current position after a sequence of movement and original point. If the distance is a float, then just print the nearest integer. 
+**NOTE**:User input should be U5 for Up 5, D3 for Down 3, L3 for Left 3 and R2 for Right 2
 
 Example: If the following tuples are given as input to the program:
 ```
-UP 5
-DOWN 3
-LEFT 3
-RIGHT 2
+U5
+D3
+L3
+R2
 ```
 Then, the output of the program should be: 2. 
 
-### 5. Literary Monster 🐑  
-Write a program that, given a text file, print the total number of occurrences and percentage of each word in the file. (Try it out with lusiadas.txt!)
-The file with the contents:
 
-```
-The quick brown fox jumped over the lazy dog?!. 
-The quick jumped brown sheep lol xd.
-```
-
-Should output: 
-
-```
-16
-The: 2 occurences - 0.125%
-quick: 2 occurences - 0.125%
-brown: 2 occurences - 0.125%
-fox: 1 occurences - 0.0625%
-jumped: 2 occurences - 0.125%
-over: 1 occurences - 0.0625%
-the: 1 occurences - 0.0625%
-lazy: 1 occurences - 0.0625%
-dog: 1 occurences - 0.0625%
-sheep: 1 occurences - 0.0625%
-lol: 1 occurences - 0.0625%
-xd: 1 occurences - 0.0625%
-```
-
-### 7. See the heart ❤️ 
-
+### 5. Feel my ❤️ beat!
+Last week I went to the doctor and done an ECG. He told me I had some anomaly, but I think he is a bit dumb 😅 . So I decided to ask for the data and plot it to check it myself. He send me the data on a excel file. You can find it in the repository given. Can you plot this data for me with the correct axis labels? 
+For **extra** merit can you normalize the data so it has a 0 mean and pinpoint the several maximum Heart Beat peaks?
+**HINT**: You should do something using the mean of all values. Also look up the [annotation](https://www.mathworks.com/help/matlab/ref/annotation.html) documentation page.
 
 
 
