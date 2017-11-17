@@ -29,5 +29,5 @@ Predict the outcome of this block of code and then test it in **Matlab** :)
 ## For
 A `for` loop statement allows us to execute a statement or group of statements multiple times, usually a fixed number of times.
 <p align="center">
-<img align="center" src="https://www.tutorialspoint.com/python/images/python_for_loop.jpg">
+<img align="center" src="https://www.tutorialspoint.com/matlab/images/loop_architecture.jpg">
 </p>
