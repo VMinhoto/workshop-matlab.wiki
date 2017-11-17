@@ -11,3 +11,7 @@ Decision structures evaluate multiple expressions which produce TRUE or FALSE as
 <p align="center">
 <img align="center" src="https://www.tutorialspoint.com/matlab/images/decision_making.jpg">
 </p>
+
+``` matlab
+if
+```
