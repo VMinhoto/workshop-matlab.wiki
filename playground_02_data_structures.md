@@ -1,1 +1,24 @@
 # Matrixes Stuff
+## Vectors
+Vectors in **Matlab** can be a row vector or a column vector. A row vector is initialised like this: `rowV=[1 2 3]` and a column vector like this: `colV=[1;2;3]`. Note that spaces are used to separate row elements and `;` are used to separate column elements. All vectors are seen as a 1 column or 1 row matrix, so all operations are matrix operations.
+``` matlab
+%Assign a row vector
+rowV = [1 2 3 4 5];
+%Assign a column vector
+colV = [1;2;3;4;5]; 
+
+%Transpose a vector
+rowV' %This turns the row vector into a column vector
+
+%Accessing vector element
+rowV(3) %ans = 3
+
+%Sub-vector
+subRowV=rowV(3:5); % subRowV=[3 4 5];
+
+%Vector with uniformly spaced elements
+coolVector=[1:2:10]; %notation [beginning:step:end]
+%Can also do
+coolVectorTwo=linspace(1,10,5) %notation linspace(beggining, end, numberOfPoints)
+```
+`
