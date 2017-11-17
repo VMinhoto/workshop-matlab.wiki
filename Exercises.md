@@ -44,6 +44,7 @@ U5
 D3
 L3
 R2
+end
 ```
 Then, the output of the program should be: 2. 
 
