@@ -18,4 +18,18 @@ realPart=real(aComplex);
 %Get imaginary part of a complex number
 imaginaryPart=imag(aComplex);
 
+%Operations are done as a normal operations is a calculator
+
+%Sum
+5+3
+%Subtraction
+5-3
+%Division
+5/3
+%Multiplication
+5*3
+%Power
+5^3
+
+
 ```
