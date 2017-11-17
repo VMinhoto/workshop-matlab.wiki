@@ -77,7 +77,7 @@ disp(vectorNumbers);
 ```
 Predict the outcome of the second example and then try it on your **Matlab** 😄 
 ### While
-A `while` loop statement in Python programming language repeatedly executes a target statement as long as a given condition is true. It is very similar to the `for`cycle, but it can be more useful in some situations, for example when you don't know the number of iterations.
+A `while` loop statement in **Matlab** programming language repeatedly executes a target statement as long as a given condition is true. It is very similar to the `for`cycle, but it can be more useful in some situations, for example when you don't know the number of iterations.
 ``` matlab
 a = 10;
 % Print numbers from 10 to 20 
