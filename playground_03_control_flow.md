@@ -32,7 +32,7 @@ A `for` loop statement allows us to execute a statement or group of statements m
 <img align="center" src="https://www.tutorialspoint.com/matlab/images/loop_architecture.jpg">
 </p>
 
-```
+``` matlab
 %Print numbers from 10 to 20
 for a = 10:20 
     fprintf('value of a: %d\n', a);
