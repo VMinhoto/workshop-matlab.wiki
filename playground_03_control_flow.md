@@ -1,10 +1,13 @@
 # Control Flow
 Decision making
 * If
+* Switch Statement
 
 Loops
 * For
 * While
+* Nested Loops
+
 ## Decision Making
 ### If
 Decision structures evaluate multiple expressions which produce TRUE or FALSE as outcome. You need to determine which action to take and which statements to execute if outcome is TRUE or FALSE otherwise.
@@ -91,6 +94,36 @@ while(n<=length(vectorNumbers))
     n = n + 1;
 end
 disp(vectorNumbers);
+```
+
+Predict the outcome of the second example and then try it on your **Matlab** 😄 
+### Nested Loops
+**Matlab** allows to use one loop inside another loop. Following section shows few examples to illustrate the concept.
+
+``` matlab
+%Print prime numbers from 2 to 100
+for i=2:100
+   for j=2:100
+      if(~mod(i,j)) 
+         break; % if factor found, not prime
+      end 
+   end
+   if(j > (i/j))
+      fprintf('%d is prime\n', i);
+   end
+end
+
+%Matrix Filler
+rows=3;
+columns=3;
+matrix=zeros(3,3);
+counter=1;
+for i=1:rows
+    for j=1:columns
+        matrix(i,j)=counter;
+        counter=counter+1;
+    end
+end
 ```
 
 Predict the outcome of the second example and then try it on your **Matlab** 😄 
