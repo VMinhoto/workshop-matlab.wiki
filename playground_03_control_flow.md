@@ -31,6 +31,7 @@ A `for` loop statement allows us to execute a statement or group of statements m
 <p align="center">
 <img align="center" src="https://www.tutorialspoint.com/matlab/images/loop_architecture.jpg">
 </p>
+
 ```
 %Print numbers from 10 to 20
 for a = 10:20 
