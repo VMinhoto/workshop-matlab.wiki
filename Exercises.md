@@ -16,7 +16,7 @@ Example:
 ### 3. All I want for Christmas 🎄 
 Is it too soon for the Christmas? Not in our **Matlab** workshop!
 
-Write a program that asks the user how big he wants his tree and then draw it. At the end, you should have something like this. 
+Write a program that asks the user how big he wants his tree and then draws it. At the end, you should have something like this. 
 
 ```
 Enter number of rows: 3
