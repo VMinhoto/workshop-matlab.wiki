@@ -48,7 +48,7 @@ end
 ```
 Then, the output of the program should be: 2. 
 
-### 5. 🗻 Meet my home
+### 5. Meet my home 🗻
 I am from far and I miss my home. I have developed a function, homeMountain, that returns a 49*49 Matrix with data that displays the height from the my hometown. Can you make a 3D plot of it? 
 **NOTE**: you can find the function in the repository.
 
