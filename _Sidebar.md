@@ -16,6 +16,7 @@
 
 ## Brought you by
 ![](https://avatars1.githubusercontent.com/u/33106297?s=70)
+<img align="center" src="https://avatars1.githubusercontent.com/u/33106297?s=70">
 
 :octocat: [Vitor Daniel Minhoto](https://github.com/VMinhoto)
 ___
