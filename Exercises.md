@@ -54,7 +54,7 @@ Last week I went to the doctor and done an ECG. He told me I had some anomaly, b
 
 For **extra** merit can you normalize the data so it has a 0 mean and pinpoint the several maximum Heart Beat peaks?
 
-**HINT**: You should do something using the mean of all array values. Also look up the [annotation](https://www.mathworks.com/help/matlab/ref/annotation.html) documentation page.
+**HINT**: You should do something using the mean of all vector values. Also look up the [annotation](https://www.mathworks.com/help/matlab/ref/annotation.html) documentation page.
 
 
 
