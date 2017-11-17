@@ -15,7 +15,9 @@
 ## Challenges
 
 ## Brought you by
+<p align="center">
 <img align="center" src="https://avatars1.githubusercontent.com/u/33106297?s=70">
+</p>
 
 :octocat: [Vitor Daniel Minhoto](https://github.com/VMinhoto)
 ___
