@@ -13,7 +13,20 @@ Example:
 [0 2 4]
 ```
 
-### 3. Follow the robots 🤖 
+### 3. All I want for Christmas 🎄 
+Is it too soon for the Christmas? Not in our **Matlab** workshop!
+
+Write a program that asks the user how big he wants his tree and then draw it. At the end, you should have something like this. 
+
+```
+Enter number of rows: 3
+  *
+ ***
+*****
+  | 
+```
+
+### 4. Follow the robots 🤖 
 A robot moves in a plane starting from the original point (1,1). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps. The trace of robot movement is shown as the following:
 ```
 UP 5
@@ -33,7 +46,7 @@ RIGHT 2
 ```
 Then, the output of the program should be: 2. 
 
-### 4. Literary Monster 🐑  
+### 5. Literary Monster 🐑  
 Write a program that, given a text file, print the total number of occurrences and percentage of each word in the file. (Try it out with lusiadas.txt!)
 The file with the contents:
 
@@ -59,3 +72,9 @@ sheep: 1 occurences - 0.0625%
 lol: 1 occurences - 0.0625%
 xd: 1 occurences - 0.0625%
 ```
+
+### 7. See the heart ❤️ 
+
+
+
+
