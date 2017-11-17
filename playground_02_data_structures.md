@@ -26,12 +26,32 @@ coolVectorTwo=linspace(1,10,5) %notation linspace(beggining, end, numberOfPoints
 **Matlab** sees everything as Matrixes. Here you have some examples
 ``` matlab
 a = [ 11 12 13 14 15; 21 22 23 24 25; 31 32 33 34 35; 41 42 43 44 45; 51 52 53 54 54];
+%{
 a =
 
     11    12    13    14    15
     21    22    23    24    25
     31    32    33    34    35
     41    42    43    44    45
-    51    52    53    54    54
+    51    52    53    54    55
+}%
+
+%Get a matrix element
+element=a(1,3); %Syntax: name(row, column). element = 13;
+%Get 2nd line of matrix
+line=(2,:);
+%Get sub-matrix from 2nd to 4th column and from 2nd to 4th column.
+subMatrix=(2:4,2:4);
+
+%Eliminate the 5th row of a
+a(5,:)=[];
+%{
+a =
+
+    11    12    13    14    15
+    21    22    23    24    25
+    31    32    33    34    35
+    41    42    43    44    45
+}%
 
 ```
