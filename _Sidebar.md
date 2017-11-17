@@ -5,7 +5,7 @@
 
 ## Playgrounds
 1. [Primitive Variables](https://github.com/VMinhoto/workshop-matlab/wiki/playground_01_primitive_variables)
-2. [Data Structures](https://github.com/VMinhoto/workshop-matlab/wiki/playground_02_data_structures)
+2. [Matrixes Stuff](https://github.com/VMinhoto/workshop-matlab/wiki/playground_02_data_structures)
 3. [Control Flow](https://github.com/VMinhoto/workshop-matlab/wiki/playground_03_control_flow)
 4. [Functions](https://github.com/VMinhoto/workshop-matlab/wiki/playground_04_functions)
 5. [IO](https://github.com/VMinhoto/workshop-matlab/wiki/playground_05_IO)
