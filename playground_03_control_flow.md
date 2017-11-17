@@ -50,11 +50,14 @@ grade = 'B';
 ```
 
 Predict the outcome of this block of code and then test it in **Matlab** 😄  Change the grade variable to the grade you think you'll have in this workshop!
-## For
-A `for` loop statement allows us to execute a statement or group of statements multiple times, usually a fixed number of times.
+## Loops
+
 <p align="center">
 <img align="center" src="https://www.tutorialspoint.com/matlab/images/loop_architecture.jpg">
 </p>
+
+### For
+A `for` loop statement allows us to execute a statement or group of statements multiple times, usually a fixed number of times.
 
 ``` matlab
 %Print numbers from 10 to 20
@@ -70,7 +73,7 @@ end
 disp(vectorNumbers);
 ```
 Predict the outcome of the second example and then try it on your **Matlab** 😄 
-## While
+### While
 A `while` loop statement in Python programming language repeatedly executes a target statement as long as a given condition is true. It is very similar to the `for`cycle, but it can be more useful in some situations, for example when you don't know the number of iterations.
 ``` matlab
 a = 10;
