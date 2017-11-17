@@ -19,7 +19,7 @@ elseif (x == 0) % else if
     % commands can be written in the same line as long as they are separated by ;
     disp('zerooooooo'); disp('oooooooooo');
 else
-    disp('bigger than'); disp(0);
+    fprintf('bigger than %d\n', 0);
     disp('I am still within the else clause!')
 end
 
@@ -31,3 +31,17 @@ A `for` loop statement allows us to execute a statement or group of statements m
 <p align="center">
 <img align="center" src="https://www.tutorialspoint.com/matlab/images/loop_architecture.jpg">
 </p>
+```
+%Print numbers from 10 to 20
+for a = 10:20 
+    fprintf('value of a: %d\n', a);
+end
+
+%Fill elements in a vector
+vectorNumbers=zeros(1,10);
+for n = 1:length(vectorNumbers)
+    vectorNumbers(n)=n;
+end
+disp(vectorNumbers);
+```
+Predict the outcome of the second example and then try it on your **Matlab** 😄 
