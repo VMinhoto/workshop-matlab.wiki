@@ -1,6 +1,6 @@
 # Primitive Variables
 ## Numbers
-Number type variables store numeric values. By default a numeric variable in **Matlab** is stored as a double.
+Number type variables store numeric values. By default a numeric variable in **Matlab** is stored as a double. All **Matlab** values are seen as arrays. Even if just assign on number it is seen as a 1 value Array.
 ```matlab
 
 %Assigning a variable
@@ -35,10 +35,12 @@ examplePower=5^3;
 %Square Root
 exampleSqrt=sqrt(5);
 
-%If you forget your variables you can look at the variables space or perform the comand who
+%If you forget your variables you can look at the variables space 
+%or perform the command who
 who; %This command will list the variables! Try it!
 %If you want some more detail about the variables  you can perform whos
 whos; %Try it yourself :)
 
 ```
 ## Strings
+In **Matlab** we create stings just by using ' '. If you remember **Matlab** sees all variables as arrays. This way a String is seen as an array of Chars(Characters).
