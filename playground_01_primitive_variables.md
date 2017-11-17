@@ -55,27 +55,27 @@ aString = '333333'
 
 coolString = 'The quick brown fox jumped over the lazy dog'
 
-# get string length (number of characters)
-length = length(coolString)  # 44
+% get string length (number of characters)
+length = length(coolString)  % 44
 
-# Matlab slices use (start:stop)
-# Remember, Matlab index starts with 1. 
-index1 = coolString(1)  # the letter 'T'
-index6 = coolString(6)  # the letter 'u'
+% Matlab slices use (start:stop)
+% Remember, Matlab index starts with 1. 
+index1 = coolString(1)  % the letter 'T'
+index6 = coolString(6)  % the letter 'u'
 
-lastChar = coolString(length(coolString))  # the letter 'g'
+lastChar = coolString(length(coolString))  % the letter 'g'
 
-coolSlice = coolString(5:23)  # the string 'quick brown fox jum'
+coolSlice = coolString(5:23)  % the string 'quick brown fox jum'
 
-coolSliceFromStart = coolString(:23)  # the string 'The quick brown fox jum'
+coolSliceFromStart = coolString(:23)  % the string 'The quick brown fox jum'
 
-coolSliceToEnd = coolString(4:length(coolString))  # 'quick brown fox jumped over the lazy dog'
+coolSliceToEnd = coolString(4:length(coolString))  % 'quick brown fox jumped over the lazy dog'
 
-pointlessSlice = coolString(:)  # the original string
+pointlessSlice = coolString(:)  % the original string
 
-#concatenation of strings
+%concatenation of strings
 pp = 'pen pineapple'
 ap = 'apple pen'
-concatenation = strcat(pp,ap) #pen pineapple apple pen
+concatenation = strcat(pp,ap) %pen pineapple apple pen
 
 ```
