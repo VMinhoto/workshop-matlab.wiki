@@ -46,3 +46,24 @@ end
 disp(vectorNumbers);
 ```
 Predict the outcome of the second example and then try it on your **Matlab** 😄 
+## While
+A `while` loop statement in Python programming language repeatedly executes a target statement as long as a given condition is true. It is very similar to the `for`cycle, but it can be more useful in some situations, for example when you don't know the number of iterations.
+``` matlab
+a = 10;
+% Print numbers from 10 to 20 
+while( a < 20 )
+   fprintf('value of a: %d\n', a);
+   a = a + 1;
+end
+
+%Fill elements in a vector
+vectorNumbers=zeros(1,10);
+n=1
+while(n<=length(vectorNumbers))
+    vectorNumbers(n)=n;
+    n = n + 1;
+end
+disp(vectorNumbers);
+```
+
+Predict the outcome of the second example and then try it on your **Matlab** 😄 
