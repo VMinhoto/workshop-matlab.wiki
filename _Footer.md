@@ -1,1 +1,1 @@
-:octocat: [Vitor Daniel Minhoto](https://github.com/VMinhoto)
+<p align="center">:octocat: [Vitor Daniel Minhoto](https://github.com/VMinhoto)</p>
