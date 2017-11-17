@@ -21,4 +21,17 @@ coolVector=[1:2:10]; %notation [beginning:step:end]
 %Can also do
 coolVectorTwo=linspace(1,10,5) %notation linspace(beggining, end, numberOfPoints)
 ```
-`
+
+## Matrix 
+**Matlab** sees everything as Matrixes. Here you have some examples
+``` matlab
+a = [ 11 12 13 14 15; 21 22 23 24 25; 31 32 33 34 35; 41 42 43 44 45; 51 52 53 54 54];
+a =
+
+    11    12    13    14    15
+    21    22    23    24    25
+    31    32    33    34    35
+    41    42    43    44    45
+    51    52    53    54    54
+
+```
