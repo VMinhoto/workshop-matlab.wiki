@@ -51,7 +51,9 @@ Then, the output of the program should be: 2.
 
 ### 5. Feel my ❤️ beat!
 Last week I went to the doctor and done an ECG. He told me I had some anomaly, but I think he is a bit dumb 😅 . So I decided to ask for the data and plot it to check it myself. He send me the data on a excel file. You can find it in the repository given. Can you plot this data for me with the correct axis labels? 
+
 For **extra** merit can you normalize the data so it has a 0 mean and pinpoint the several maximum Heart Beat peaks?
+
 **HINT**: You should do something using the mean of all values. Also look up the [annotation](https://www.mathworks.com/help/matlab/ref/annotation.html) documentation page.
 
 
