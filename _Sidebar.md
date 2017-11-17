@@ -9,6 +9,7 @@
 3. [Control Flow](https://github.com/VMinhoto/workshop-matlab/wiki/playground_03_control_flow)
 4. [Functions](https://github.com/VMinhoto/workshop-matlab/wiki/playground_04_functions)
 5. [IO](https://github.com/VMinhoto/workshop-matlab/wiki/playground_05_IO)
+6. [Plotting](https://github.com/VMinhoto/workshop-matlab/wiki/playground_06_plotting)
 
 ## Exercises
 
