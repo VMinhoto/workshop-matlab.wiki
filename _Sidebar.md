@@ -13,6 +13,13 @@
 
 ## Exercises
 
+1. [Initiation 🌱 ](https://github.com/VMinhoto/workshop-matlab/wiki/exercises)
+2. [The Matrices Begin 🔢 ](https://github.com/VMinhoto/workshop-matlab/wiki/exercises)
+3. [All I want for Christmas 🎄  ](https://github.com/VMinhoto/workshop-matlab/wiki/exercises)
+4. [Follow the robots 🤖  ](https://github.com/VMinhoto/workshop-matlab/wiki/exercises)
+5. [Meet my home 🗻](https://github.com/VMinhoto/workshop-matlab/wiki/exercises)
+6. [Feel my ❤️ beat! ](https://github.com/VMinhoto/workshop-matlab/wiki/exercises)
+
 ## Challenges
 
 ## Brought you by
