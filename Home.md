@@ -10,7 +10,7 @@ This is where you will find some **examples**. With this **examples** you will b
 5. [IO](https://github.com/VMinhoto/workshop-matlab/wiki/playground_05_IO) - Input/output from console and files.
 
 ## Exercises
-In this section you will find some exercises for you to follow at your own pace. Feel free to jump basic stuff if you already feel comfortable with that category. Also if you have some questions ask the monitores! If you are working at home just send them by e-mail!
+In this section you will find some [exercises](https://github.com/VMinhoto/workshop-matlab/wiki/Exercises) for you to follow at your own pace. Feel free to jump basic stuff if you already feel comfortable with that category. Also if you have some questions ask the monitores! If you are working at home just send them by e-mail!
 
 ## Challenges
 In this section you will find a set of problems from the real world that you can solve using **Matlab**. They are a bit harder then the exercises, but also more rewarding. Have fun!
