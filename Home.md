@@ -8,6 +8,7 @@ This is where you will find some **examples**. With this **examples** you will b
 3. [Control Flow](https://github.com/VMinhoto/workshop-matlab/wiki/playground_03_control_flow) - `if`, `for` and `while`
 4. [Functions](https://github.com/VMinhoto/workshop-matlab/wiki/playground_04_functions) - Functions, input/output parameters and error tests.
 5. [IO](https://github.com/VMinhoto/workshop-matlab/wiki/playground_05_IO) - Input/output from console and files.
+6. [Plotting](https://github.com/VMinhoto/workshop-matlab/wiki/playground_06_plotting) - Plot data in **Matlab**
 
 ## Exercises
 In this section you will find some [exercises](https://github.com/VMinhoto/workshop-matlab/wiki/Exercises) for you to follow at your own pace. Feel free to jump basic stuff if you already feel comfortable with that category. Also if you have some questions ask the monitores! If you are working at home just send them by e-mail!
