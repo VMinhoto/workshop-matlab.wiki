@@ -3,7 +3,7 @@
 Write a program which will find such numbers which are divisible by 7 but are not a multiple of 5, between 2000 and 3200 (both included). 
 
 ### 2. The Matrices Begin 🔢 
-Write a function which takes 2 digits, X and Y, as input and generates a 2-dimensional array. 
+Write a **function** which takes 2 digits, X and Y, as input and generates a 2-dimensional array. 
 The element value in the `i-th` row and `j-th` column of the array should be `i*j`. 
 Example:
 
@@ -14,7 +14,7 @@ Example:
 ```
 
 ### 3. Follow the robots 🤖 
-A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps. The trace of robot movement is shown as the following:
+A robot moves in a plane starting from the original point (1,1). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps. The trace of robot movement is shown as the following:
 ```
 UP 5
 DOWN 3
