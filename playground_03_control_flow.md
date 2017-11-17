@@ -21,8 +21,8 @@ elseif (x == 0): % else if
     disp('zerooooooo'); display('oooooooooo');
 else
     disp('bigger than', 0)
-    print('I'm still within the else clause!')
+    print('I amm still within the else clause!')
 end
 
-print('They kicked me out of the clause :'(')
+print('They kicked me out of the clause :(')
 ```
