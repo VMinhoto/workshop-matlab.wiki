@@ -36,6 +36,7 @@ RIGHT 2
 ```
 
 The numbers after each direction are steps. Write a program to read directions from the workspace, while the user don't input end, and compute the distance from current position after a sequence of movement and original point. If the distance is a float, then just print the nearest integer. 
+
 **NOTE**:User input should be U5 for Up 5, D3 for Down 3, L3 for Left 3 and R2 for Right 2
 
 Example: If the following tuples are given as input to the program:
@@ -50,6 +51,7 @@ Then, the output of the program should be: 2.
 
 ### 5. Meet my home 🗻
 I am from far and I miss my home. I have developed a function, homeMountain, that returns a 49*49 Matrix with data that displays the height from the my hometown. Can you make a 3D plot of it? 
+
 **NOTE**: you can find the function in the repository.
 
 ### 6. Feel my ❤️ beat!
