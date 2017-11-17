@@ -21,4 +21,7 @@
 
 <p align="center"> :octocat: <a href="https://github.com/VMinhoto">Vitor Daniel Minhoto</a></p>
 ___
-![](http://up.ieee-pt.org/assets/images/ieee.png)
+
+<p align="center">
+<img align="center" src="http://up.ieee-pt.org/assets/images/ieee.png">
+</p>
