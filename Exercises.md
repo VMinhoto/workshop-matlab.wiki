@@ -8,9 +8,9 @@ The element value in the `i-th` row and `j-th` column of the array should be `i*
 Example:
 
  ```
-[0 0 0] 
-[0 1 2]
-[0 2 4]
+[1 2 3] 
+[2 4 6]
+[3 6 9]
 ```
 
 ### 3. All I want for Christmas 🎄 
