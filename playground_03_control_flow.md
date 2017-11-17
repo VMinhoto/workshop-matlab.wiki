@@ -26,7 +26,30 @@ end
 
 disp('They kicked me out of the clause :(')
 ```
-Predict the outcome of this block of code and then test it in **Matlab** :)
+Predict the outcome of this block of code and then test it in **Matlab** 😄 
+### Switch Statement
+A switch block conditionally executes one set of statements from several choices. Each choice is covered by a case statement.
+``` matlab
+grade = 'B';
+   switch(grade)
+   case 'A' 
+      fprintf('Excellent!\n' );
+   case 'B' 
+      fprintf('Well done\n' );
+   case 'C' 
+      fprintf('Well done\n' );
+   case 'D'
+      fprintf('You passed\n' );
+   
+   case 'F' 
+      fprintf('Better try again\n' );
+     
+   otherwise
+      fprintf('Invalid grade\n' );
+   end
+```
+
+Predict the outcome of this block of code and then test it in **Matlab** 😄  Change the grade variable to the grade you think you'll have in this workshop!
 ## For
 A `for` loop statement allows us to execute a statement or group of statements multiple times, usually a fixed number of times.
 <p align="center">
