@@ -5,7 +5,8 @@ Decision making
 Loops
 * For
 * While
-## If
+## Decision Making
+### If
 Decision structures evaluate multiple expressions which produce TRUE or FALSE as outcome. You need to determine which action to take and which statements to execute if outcome is TRUE or FALSE otherwise.
 
 <p align="center">
