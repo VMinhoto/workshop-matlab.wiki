@@ -1,4 +1,5 @@
 # Primitive Variables
+[aaaa](Numbers)
 ## Numbers
 Number type variables store numeric values. By default a numeric variable in **Matlab** is stored as a double.
 ```matlab
@@ -35,10 +36,10 @@ examplePower=5^3;
 %Square Root
 exampleSqrt=sqrt(5);
 
-%%If you forget your variables you can look at the variables space or perform the comand who
+%If you forget your variables you can look at the variables space or perform the comand who
 who; %This command will list the variables! Try it!
 %If you want some more detail about the variables  you can perform whos
 whos; %Try it yourself :)
 
-
 ```
+## Strings
