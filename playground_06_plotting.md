@@ -32,7 +32,7 @@ figure(1);
 plot(x, y), xlabel('x'), ylabel('Sin(x)'), title('Sin(x) Graph'),
 grid on, axis equal
 
-#Plot 2 functions on same graph
+%Plot 2 functions on same graph
 figure(2)
 g = cos(x);
 plot(x, y, x, g, '.-'), legend('Sin(x)', 'Cos(x)')
