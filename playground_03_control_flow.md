@@ -16,7 +16,7 @@ Decision structures evaluate multiple expressions which produce TRUE or FALSE as
 x = 10
 if (x < 0) %parenthesis are optional
     disp('smaller than zero') 
-elseif (x == 0): % else if
+elseif (x == 0) % else if
     % commands can be written in the same line as long as they are separated by ;
     disp('zerooooooo'); disp('oooooooooo');
 else
@@ -24,5 +24,5 @@ else
     print('I amm still within the else clause!')
 end
 
-print('They kicked me out of the clause :(')
+disp('They kicked me out of the clause :(')
 ```
