@@ -38,7 +38,8 @@ Write a program that, given a text file, print the total number of occurrences a
 The file with the contents:
 
 ```
-The quick brown fox jumped over the lazy dog?!. The quick jumped brown sheep lol xd.
+The quick brown fox jumped over the lazy dog?!. 
+The quick jumped brown sheep lol xd.
 ```
 
 Should output: 
