@@ -18,10 +18,11 @@ if (x < 0) %parenthesis are optional
     disp('smaller than zero') 
 elseif (x == 0): % else if
     % commands can be written in the same line as long as they are separated by ;
-    disp("zerooooooo"); display("oooooooooo");
+    disp('zerooooooo'); display('oooooooooo');
 else
     disp('bigger than', 0)
     print('I'm still within the else clause!')
+end
 
 print('They kicked me out of the clause :'(')
 ```
