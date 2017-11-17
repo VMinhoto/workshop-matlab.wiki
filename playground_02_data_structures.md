@@ -55,3 +55,5 @@ a =
 %}
 
 ```
+
+**Matrix** operations are really simple. For some quick reference you can consult the [documentation](https://www.mathworks.com/help/matlab/examples/basic-matrix-operations.html).
