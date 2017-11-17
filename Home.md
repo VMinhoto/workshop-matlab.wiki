@@ -27,3 +27,6 @@ Unfortunately **Matlab** is a payed software. You can access it for free at almo
 Also you can get **Octave**. **Octave** is a free software that is used to edit and run .m files (**Matlab** files). Basically is a free Matlab XD. You can get it here: [Download Octave](https://www.gnu.org/software/octave/). It is compatible with Linus, macOS and Windows. 
 
 The diference between both of them is that **Octave** is a bit more 'permissive' in terms of syntax. For example, **Octave** allows using " " and ' ' for strings and **Matlab** only allows for ' '.
+
+## Aknowledgements
+This Workshop was adapted from an existing one developed by :octocat: [Miguel Sozinho Ramalho](https://github.com/msramalho) :octocat: [João Bernardo Mota](https://github.com/areadrill)
