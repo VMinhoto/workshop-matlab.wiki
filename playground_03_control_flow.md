@@ -13,15 +13,14 @@ Decision structures evaluate multiple expressions which produce TRUE or FALSE as
 </p>
 
 ``` matlab
-x = 10
 if (x < 0) %parenthesis are optional
     disp('smaller than zero') 
 elseif (x == 0) % else if
     % commands can be written in the same line as long as they are separated by ;
     disp('zerooooooo'); disp('oooooooooo');
 else
-    disp('bigger than', 0)
-    print('I amm still within the else clause!')
+    disp('bigger than'); disp(0);
+    disp('I amm still within the else clause!')
 end
 
 disp('They kicked me out of the clause :(')
