@@ -19,6 +19,6 @@
 <img align="center" src="https://avatars1.githubusercontent.com/u/33106297?s=70">
 </p>
 
-:octocat: [Vitor Daniel Minhoto](https://github.com/VMinhoto)
+<p align="center"> :octocat: <a href="https://github.com/VMinhoto">Vitor Daniel Minhoto</a></p>
 ___
 ![](http://up.ieee-pt.org/assets/images/ieee.png)
