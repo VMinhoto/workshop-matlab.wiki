@@ -5,6 +5,8 @@ Number type variables store numeric values. By default a numeric variable in **M
 
 %Assigning a variable
 aVariable=3;
+%Multiple assignements
+variableOne=1; variableTwo=2; variableThree=3;
 
 %Assigning an int
 anInt=int16(3);
@@ -21,15 +23,22 @@ imaginaryPart=imag(aComplex);
 %Operations are done as a normal operations is a calculator
 
 %Sum
-5+3
+exampleSum=5+3;
 %Subtraction
-5-3
+exampleSubtraction=5-3;
 %Division
-5/3
+exampleDivision=5/3;
 %Multiplication
-5*3
+exampleMultiplication=5*3;
 %Power
-5^3
+examplePower=5^3;
+%Square Root
+exampleSqrt=sqrt(5);
+
+%%If you forget your variables you can look at the variables space or perform the comand who
+who; %This command will list the variables! Try it!
+%If you want some more detail about the variables  you can perform whos
+whos; %Try it yourself :)
 
 
 ```
