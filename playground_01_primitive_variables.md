@@ -42,6 +42,7 @@ who; %This command will list the variables! Try it!
 whos; %Try it yourself :)
 
 ```
+
 ## Strings
 In **Matlab** we create stings just by using ' '. If you remember **Matlab** sees all variables as arrays. This way a String is seen as an array of Chars(Characters).
 
@@ -60,7 +61,7 @@ length = length(coolString)  # 44
 # Matlab slices use (start:stop)
 # Remember, Matlab index starts with 1. 
 index1 = coolString(1)  # the letter 'T'
-index6 = coolString[6]  # the letter 'u'
+index6 = coolString(6)  # the letter 'u'
 
 lastChar = coolString(length(coolString))  # the letter 'g'
 
