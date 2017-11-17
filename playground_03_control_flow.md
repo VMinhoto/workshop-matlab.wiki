@@ -1,10 +1,10 @@
 # Control Flow
 Decision making
-* if
+* If
 
 Loops
-* for
-* while
+* For
+* While
 ## If
 Decision structures evaluate multiple expressions which produce TRUE or FALSE as outcome. You need to determine which action to take and which statements to execute if outcome is TRUE or FALSE otherwise.
 
