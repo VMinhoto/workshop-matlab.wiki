@@ -41,11 +41,11 @@ The numbers after each direction are steps. Write a program to read directions f
 
 Example: If the following tuples are given as input to the program:
 ```
-U5
-D3
-L3
-R2
-end
+'U5'
+'D3'
+'L3'
+'R2'
+'end'
 ```
 Then, the output of the program should be: 2. 
 
