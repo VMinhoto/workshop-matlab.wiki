@@ -20,8 +20,9 @@ elseif (x == 0) % else if
     disp('zerooooooo'); disp('oooooooooo');
 else
     disp('bigger than'); disp(0);
-    disp('I amm still within the else clause!')
+    disp('I am still within the else clause!')
 end
 
 disp('They kicked me out of the clause :(')
 ```
+Predict the outcome of this block of code and then test it in **Matlab** :)
